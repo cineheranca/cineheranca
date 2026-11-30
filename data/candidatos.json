@@ -198,6 +198,17 @@
   "aprovar": false
  },
  {
+  "name": "RHAP: We Know Survivor",
+  "url": "https://rss.pdrl.fm/37683e/feeds.podcastmirror.com/survivor-rhap",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "AO",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
   "name": "Cine para todos",
   "url": "https://anchor.fm/s/f0d7666c/podcast/rss",
   "lang": "es",
@@ -382,6 +393,17 @@
   "country": "AR",
   "score": 0.6,
   "encontrada": "2026-11-23",
+  "aprovar": false
+ },
+ {
+  "name": "That's Messed Up: An SVU Podcast",
+  "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/cf7e6913-a01e-4666-a095-b24c0047c637/c3a2c876-20bf-449b-8d54-b24c0047c64d/podcast.rss",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "AR",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
   "aprovar": false
  },
  {
@@ -902,6 +924,39 @@
   "aprovar": false
  },
  {
+  "name": "Cine Aparte con Fernanda Solórzano",
+  "url": "https://feeds.acast.com/public/shows/f53fcaa7-a981-4395-905e-b933ecd10e74",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "No es otro podcast de Cine Adolescente",
+  "url": "https://feeds.ivoox.com/feed_fg_f12469194_filtro_1.xml",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "The MODUS Files - A Fallout Audio Drama Podcast Series",
+  "url": "https://anchor.fm/s/3cb2acc8/podcast/rss",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
   "name": "Wundervolle Kinotipps | Der li.wu.-Podcast",
   "url": "https://letscast.fm/podcasts/wundervolle-kinotipps-der-li-wu-podcast-3807e14d/feed",
   "lang": "de",
@@ -1086,6 +1141,28 @@
   "country": "DE",
   "score": 0.6,
   "encontrada": "2026-11-23",
+  "aprovar": false
+ },
+ {
+  "name": "Audio Porno – Erotische Hörspiele & Kopfkino",
+  "url": "https://podcasts-host.nyc3.digitaloceanspaces.com/rss/podcast-de-143-audio-porno.rss",
+  "lang": "de",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "DE",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "VHS - Das vergnügte Heimkinosofa",
+  "url": "https://anchor.fm/s/f358a888/podcast/rss",
+  "lang": "de",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "DE",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
   "aprovar": false
  },
  {
@@ -1474,6 +1551,17 @@
   "aprovar": false
  },
  {
+  "name": "The Stranger Things Podcast",
+  "url": "https://feeds.captivate.fm/stranger-things-podcast/",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
   "name": "Super Otto - Cinema, serie tv e cultura pop",
   "url": "https://anchor.fm/s/e5714ec8/podcast/rss",
   "lang": "it",
@@ -1760,6 +1848,17 @@
   "aprovar": false
  },
  {
+  "name": "夜から映画ラジオ",
+  "url": "https://anchor.fm/s/dd81c878/podcast/rss",
+  "lang": "ja",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "JP",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
   "name": "Drapeau rouge : le podcast cinéma",
   "url": "https://anchor.fm/s/106805848/podcast/rss",
   "lang": "pt",
@@ -1911,6 +2010,39 @@
   "country": "PT",
   "score": 0.6,
   "encontrada": "2026-11-23",
+  "aprovar": false
+ },
+ {
+  "name": "Freire &amp; Marques no Cinema",
+  "url": "https://anchor.fm/s/fce243b4/podcast/rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "Oxley Bom MotoGP podcast",
+  "url": "https://rss.buzzsprout.com/2181509.rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "Cybersecurity Headlines",
+  "url": "https://rss.libsyn.com/shows/289580/destinations/2260670.xml",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
   "aprovar": false
  },
  {
@@ -2208,6 +2340,17 @@
   "country": "US",
   "score": 0.6,
   "encontrada": "2026-11-16",
+  "aprovar": false
+ },
+ {
+  "name": "3 Guys and a Flick - Movie Reviews",
+  "url": "https://feed.podbean.com/threeguysandaflick/feed.xml",
+  "lang": "en",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-11-30",
   "aprovar": false
  },
  {

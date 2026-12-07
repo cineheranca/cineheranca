@@ -209,6 +209,17 @@
   "aprovar": false
  },
  {
+  "name": "Bury Our Bones With Cinema",
+  "url": "https://feed.podbean.com/buryourboneswith/feed.xml",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "AO",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
   "name": "Cine para todos",
   "url": "https://anchor.fm/s/f0d7666c/podcast/rss",
   "lang": "es",
@@ -404,6 +415,17 @@
   "country": "AR",
   "score": 0.6,
   "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "The Shotgun Start",
+  "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/515d2905-7975-4b85-a224-b43601500d1e/3ecdf081-be76-4016-acac-b43601500d26/podcast.rss",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "AR",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
   "aprovar": false
  },
  {
@@ -715,6 +737,28 @@
   "aprovar": false
  },
  {
+  "name": "QueIssoAssim - Podcast de Cinema e Streaming",
+  "url": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/9b7494e6-2042-4ef9-bbb9-b4c601049325/f1106f2c-8fec-442c-8d71-b4c601049338/podcast.rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "BR",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Bonanas for Bonanza",
+  "url": "https://feeds.acast.com/public/shows/640a4f2c72ee79001191a96a",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "BR",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
   "name": "Cine a Bordo",
   "url": "https://anchor.fm/s/76f14ac0/podcast/rss",
   "lang": "es",
@@ -954,6 +998,28 @@
   "country": "CL",
   "score": 0.6,
   "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "#CineDebate",
+  "url": "https://anchor.fm/s/f021eb70/podcast/rss",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "The Ringer F1 Show",
+  "url": "https://feeds.megaphone.fm/paddock-pass",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
   "aprovar": false
  },
  {
@@ -1386,6 +1452,17 @@
   "aprovar": false
  },
  {
+  "name": "Cine En Serie",
+  "url": "https://feeds.ivoox.com/feed_fg_f1317588_filtro_1.xml",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "ES",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
   "name": "Horror Movie Club",
   "url": "https://www.horrormovieclub.com/episodes?format=rss",
   "lang": "en",
@@ -1713,6 +1790,17 @@
   "country": "IT",
   "score": 0.6,
   "encontrada": "2026-11-16",
+  "aprovar": false
+ },
+ {
+  "name": "Stanze di Cinema",
+  "url": "https://anchor.fm/s/f2f70c4/podcast/rss",
+  "lang": "it",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "IT",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
   "aprovar": false
  },
  {
@@ -2046,6 +2134,39 @@
   "aprovar": false
  },
  {
+  "name": "War Movie Theatre | for Fans of Classic War Films and Cinema History",
+  "url": "https://feeds.acast.com/public/shows/67bf06baddaea755a7c41553",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Countdown with Keith Olbermann",
+  "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4cab918b-b4e7-4a21-8300-aec3011bf3f1/e7682aaf-443f-41d8-945f-aec3011c5127/podcast.rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Watch What Crappens",
+  "url": "https://feeds.acast.com/public/shows/6958077f1002b08bc8529c23",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
   "name": "Культура кино",
   "url": "https://cloud.mave.digital/40358",
   "lang": "ru",
@@ -2354,6 +2475,28 @@
   "aprovar": false
  },
  {
+  "name": "superherohype.com",
+  "url": "https://www.superherohype.com/feed",
+  "lang": "en",
+  "type": "news",
+  "category": "geral",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Supernatural Then and Now",
+  "url": "https://feeds.simplecast.com/z5zBUG_0",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
   "name": "movieweb.com",
   "url": "https://movieweb.com/feed",
   "lang": "en",
@@ -2384,6 +2527,17 @@
   "country": "US",
   "score": 0.3,
   "encontrada": "2026-11-16",
+  "aprovar": false
+ },
+ {
+  "name": "screenrant.com",
+  "url": "https://screenrant.com/feed",
+  "lang": "en",
+  "type": "news",
+  "category": "geral",
+  "country": "US",
+  "score": 0.3,
+  "encontrada": "2026-12-07",
   "aprovar": false
  }
 ]

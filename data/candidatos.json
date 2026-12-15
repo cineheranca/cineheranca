@@ -759,6 +759,17 @@
   "aprovar": false
  },
  {
+  "name": "Bring Back V10s - Classic F1 stories",
+  "url": "https://feeds.acast.com/public/shows/68187f2997a58cd22e8603ae",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "BR",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
   "name": "Cine a Bordo",
   "url": "https://anchor.fm/s/76f14ac0/podcast/rss",
   "lang": "es",
@@ -1020,6 +1031,17 @@
   "country": "CL",
   "score": 0.6,
   "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Reality Hangover",
+  "url": "https://feeds.megaphone.fm/bachelor-party",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
   "aprovar": false
  },
  {
@@ -1947,6 +1969,17 @@
   "aprovar": false
  },
  {
+  "name": "下から目線のハリウッド〜映画業界の舞台ウラ全部話します〜",
+  "url": "https://anchor.fm/s/2d329b00/podcast/rss",
+  "lang": "ja",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "JP",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
   "name": "Drapeau rouge : le podcast cinéma",
   "url": "https://anchor.fm/s/106805848/podcast/rss",
   "lang": "pt",
@@ -2164,6 +2197,28 @@
   "country": "PT",
   "score": 0.6,
   "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Podcast Cinema Italiano",
+  "url": "https://anchor.fm/s/6ea04a24/podcast/rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
+  "name": "Paddock Pass Podcast",
+  "url": "https://feeds.soundcloud.com/users/soundcloud:users:157724297/sounds.rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
   "aprovar": false
  },
  {
@@ -2494,6 +2549,28 @@
   "country": "US",
   "score": 0.6,
   "encontrada": "2026-12-07",
+  "aprovar": false
+ },
+ {
+  "name": "Movie Dumpster",
+  "url": "https://anchor.fm/s/937cc854/podcast/rss",
+  "lang": "en",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
+  "name": "So Bad It's Good with Ryan Bailey",
+  "url": "https://rss.pdrl.fm/c700d1/feeds.megaphone.fm/HSW3978170683",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-12-15",
   "aprovar": false
  },
  {

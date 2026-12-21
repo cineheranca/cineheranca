@@ -770,6 +770,17 @@
   "aprovar": false
  },
  {
+  "name": "Flow Podcast",
+  "url": "https://anchor.fm/s/a5637400/podcast/rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "BR",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
   "name": "Cine a Bordo",
   "url": "https://anchor.fm/s/76f14ac0/podcast/rss",
   "lang": "es",
@@ -1045,6 +1056,17 @@
   "aprovar": false
  },
  {
+  "name": "Guía para Sobrevivir al Cine",
+  "url": "https://anchor.fm/s/e6cf93ec/podcast/rss",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
   "name": "Wundervolle Kinotipps | Der li.wu.-Podcast",
   "url": "https://letscast.fm/podcasts/wundervolle-kinotipps-der-li-wu-podcast-3807e14d/feed",
   "lang": "de",
@@ -1251,6 +1273,17 @@
   "country": "DE",
   "score": 0.6,
   "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "Bahnhofskino – Der Filmpodcast von A bis Sleaze",
+  "url": "https://bahnhofskino.podigee.io/feed/mp3",
+  "lang": "de",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "DE",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
   "aprovar": false
  },
  {
@@ -1485,6 +1518,17 @@
   "aprovar": false
  },
  {
+  "name": "Soy De Cine",
+  "url": "https://feeds.ivoox.com/feed_fg_f11138228_filtro_1.xml",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "ES",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
   "name": "Horror Movie Club",
   "url": "https://www.horrormovieclub.com/episodes?format=rss",
   "lang": "en",
@@ -1658,6 +1702,61 @@
   "country": "GB",
   "score": 0.6,
   "encontrada": "2026-11-30",
+  "aprovar": false
+ },
+ {
+  "name": "The Best Pick movie podcast",
+  "url": "https://rss.libsyn.com/shows/111221/destinations/615584.xml",
+  "lang": "en",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "Movies You Forgot You Forgot",
+  "url": "https://audioboom.com/channels/5111009.rss",
+  "lang": "en",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "Setting the Tone: An ER Retrospective",
+  "url": "https://rss.libsyn.com/shows/220742/destinations/1609298.xml",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "We Know Global Survivor",
+  "url": "https://feeds.megaphone.fm/survivorinternational",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "No Buffs | Survivor & The Traitors Recaps",
+  "url": "https://feeds.acast.com/public/shows/68188ab6eb737caf8c9ca579",
+  "lang": "en",
+  "type": "podcast",
+  "category": "series",
+  "country": "GB",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
   "aprovar": false
  },
  {
@@ -1980,6 +2079,17 @@
   "aprovar": false
  },
  {
+  "name": "ちょっと映画の話でも",
+  "url": "https://anchor.fm/s/ff734f38/podcast/rss",
+  "lang": "ja",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "JP",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
   "name": "Drapeau rouge : le podcast cinéma",
   "url": "https://anchor.fm/s/106805848/podcast/rss",
   "lang": "pt",
@@ -2219,6 +2329,17 @@
   "country": "PT",
   "score": 0.6,
   "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
+  "name": "The Daily Show: Ears Edition",
+  "url": "https://feeds.megaphone.fm/QCD2422844292",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-21",
   "aprovar": false
  },
  {

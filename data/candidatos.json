@@ -220,6 +220,39 @@
   "aprovar": false
  },
  {
+  "name": "Cinema Hangover Podcast",
+  "url": "https://media.rss.com/cinemahangoverpodcast/feed.xml",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "AO",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
+  "name": "Cinema Swirl",
+  "url": "https://feeds.feedburner.com/blogspot/cECOg",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "AO",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
+  "name": "Junkfood Cinema",
+  "url": "https://www.spreaker.com/show/3318367/episodes/feed",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "AO",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
   "name": "Cine para todos",
   "url": "https://anchor.fm/s/f0d7666c/podcast/rss",
   "lang": "es",
@@ -781,6 +814,17 @@
   "aprovar": false
  },
  {
+  "name": "Harry Potter: The Official Series Podcast",
+  "url": "https://feeds.megaphone.fm/WMHY9459724676",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "series",
+  "country": "BR",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
   "name": "Cine a Bordo",
   "url": "https://anchor.fm/s/76f14ac0/podcast/rss",
   "lang": "es",
@@ -1064,6 +1108,28 @@
   "country": "CL",
   "score": 0.6,
   "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "Game of Roses",
+  "url": "https://feeds.acast.com/public/shows/614a8b25beeabb001340b859",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
+  "name": "Off The Vine with Kaitlyn Bristowe",
+  "url": "https://rss.art19.com/off-the-vine-with-kaitlyn-bristowe",
+  "lang": "es",
+  "type": "podcast",
+  "category": "series",
+  "country": "CL",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
   "aprovar": false
  },
  {
@@ -1526,6 +1592,17 @@
   "country": "ES",
   "score": 0.6,
   "encontrada": "2026-12-21",
+  "aprovar": false
+ },
+ {
+  "name": "Cine Blockbuster",
+  "url": "https://feeds.ivoox.com/feed_fg_f11341724_filtro_1.xml",
+  "lang": "es",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "ES",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
   "aprovar": false
  },
  {
@@ -2343,6 +2420,28 @@
   "aprovar": false
  },
  {
+  "name": "Illumination Cinema Movie Podcast",
+  "url": "https://anchor.fm/s/f9801ee4/podcast/rss",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
+  "name": "Cinema Rex - Iranian Cinema Podcast",
+  "url": "https://www.cinemarexpodcast.com/feed.xml",
+  "lang": "pt",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "PT",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
+  "aprovar": false
+ },
+ {
   "name": "Культура кино",
   "url": "https://cloud.mave.digital/40358",
   "lang": "ru",
@@ -2692,6 +2791,17 @@
   "country": "US",
   "score": 0.6,
   "encontrada": "2026-12-15",
+  "aprovar": false
+ },
+ {
+  "name": "Now Playing - The Movie Review Podcast",
+  "url": "http://podcast.nowplayingpodcast.com/feed.xml",
+  "lang": "en",
+  "type": "podcast",
+  "category": "cinema",
+  "country": "US",
+  "score": 0.6,
+  "encontrada": "2026-12-28",
   "aprovar": false
  },
  {
